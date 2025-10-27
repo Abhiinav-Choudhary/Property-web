@@ -1,0 +1,34 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "name": "Sea View Villa",
+      "type": "Villa",
+      "price": 250000,
+      "location": "Goa",
+      "description": "Beautiful villa with ocean view.",
+      "image": "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1045/media/minor/anantara/images/anantara-mina-al-arab-ras-al-khaimah-resort/02_accommodation/08_peninsula_sea_view_pool_villa/anantara_mina_al_arab_ras_al_khaimah_resort_guest_room_peninsula_sea_view_pool_villa_exterior_880x475.jpg"
+    },
+
+    {
+      "id": "7ed7",
+      "name": "sideway zone",
+      "type": "Plot",
+      "price": "4563217",
+      "location": "near los angelas",
+      "description": "sideway home ",
+      "image": "https://cdn.prod.website-files.com/609ceaccba7b605f38726f54/667a2fe913a47e03d07fa6a1_14.png"
+    },
+ 
+    {
+      "id": "e2d5",
+      "name": "redwood house",
+      "type": "Apartment",
+      "price": "89632145",
+      "location": "mexico",
+      "description": "great polish wood",
+      "image": "https://www.ecoprops.co.za/images/slide-1.jpg"
+    }
+
+  ]
+}
